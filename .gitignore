@@ -11,3 +11,4 @@ dist/
 *.key
 crash.log
 crash.*.log
+*:Zone.Identifier
