@@ -1,13 +1,13 @@
-name: Deploy to GitHub Pages 
+name: Deploy to GitHub Pages
 
 on:
     push:
-        branches: [ main ] 
+        branches: [ main ]
 permissions:
     pages: write
     id-token: write
 jobs:
-    build: 
-         
+    build:
+
     deploy:                   #publica
-            
+
